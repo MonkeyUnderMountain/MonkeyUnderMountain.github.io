@@ -1,0 +1,17 @@
+# Dependencies & build output
+node_modules/
+dist/
+
+# Tooling & cache
+.vite/
+.npm-cache/
+*.tsbuildinfo
+
+# Local env & logs
+*.local
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
